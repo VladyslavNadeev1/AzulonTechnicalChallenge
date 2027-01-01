@@ -4,6 +4,9 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/AzureLight/Scenes/Game.unity
+    guid: 315c64a7aa5e5ea4c9b229b2547c6d93
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
