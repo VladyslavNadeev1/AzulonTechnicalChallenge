@@ -32,7 +32,23 @@ namespace AzureLight.Content
             && _water != null
             && Icon != null
             && !string.IsNullOrEmpty(DisplayName)
-            && !_effects.Contains(null);
+            && AreEffectsConfigured;
+
+        private bool AreEffectsConfigured
+        {
+            get
+            {
+                for (var i = 0; i < _effects.Count; i++)
+                {
+                    if (_effects[i] is null or IConfigurableEffect { IsConfigured: false })
+                    {
+                        return false;
+                    }
+                }
+
+                return true;
+            }
+        }
 
         IAffinity IRelic.Affinity => _affinity;
 
