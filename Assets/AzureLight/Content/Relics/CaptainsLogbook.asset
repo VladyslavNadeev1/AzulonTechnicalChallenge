@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 644c76a842e453043b5e9335b0d675b4, type: 3}
+  m_Name: CaptainsLogbook
+  m_EditorClassIdentifier: AzureLight.Content::AzureLight.Content.RelicDefinition
+  _affinity: {fileID: 11400000, guid: d0dc8df7607732b44a55151422b6ee8c, type: 2}
+  _water: {fileID: 11400000, guid: 51ddb9c137a12e147b5e54f3d875bf12, type: 2}
+  _effects:
+  - rid: 4003360353988116698
+  <DisplayName>k__BackingField: Captain's Logbook
+  <Description>k__BackingField: Every relic you find writes itself into the margins.
+  <Icon>k__BackingField: {fileID: 21300000, guid: 2155fed5e39dee048b244ca70043a0f6, type: 3}
+  <Glow>k__BackingField: 5
+  <Price>k__BackingField: 34
+  references:
+    version: 2
+    RefIds:
+    - rid: 4003360353988116698
+      type: {class: CollectionGlow, ns: AzureLight.Content, asm: AzureLight.Content}
+      data:
+        _glow: 1
