@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 626697a7355a1594cb81509ca0d151df, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: AzureLight.Presentation::AzureLight.Presentation.SoundBank
+  <Salvage>k__BackingField: {fileID: 8300000, guid: a163e2843dddde847adb4753b32c24c5, type: 3}
+  <Refusal>k__BackingField: {fileID: 8300000, guid: 9b0ed0fdc7ef1324786648b9a23c3a5c, type: 3}
+  <PlaceRelic>k__BackingField: {fileID: 8300000, guid: 0e9e7147fd0dee14da94313af3886c4d, type: 3}
+  <RemoveRelic>k__BackingField: {fileID: 8300000, guid: 7b8defe9ebdfc624da06800afdb22c3b, type: 3}
+  <BeamSweep>k__BackingField: {fileID: 8300000, guid: b311f96e4fada39458eda8139f1fe581, type: 3}
+  <ShipGuided>k__BackingField: {fileID: 8300000, guid: 42319a864ae872e4dae1628e866cee28, type: 3}
+  <WatersRevealed>k__BackingField: {fileID: 8300000, guid: 863235b589619674f88f0079bce41cb2, type: 3}
+  <Dawn>k__BackingField: {fileID: 8300000, guid: 49f235c31a33afa4f8a9257f99613e56, type: 3}

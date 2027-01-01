@@ -1,6 +1,6 @@
 {
   "name": "AzureLight.Presentation",
   "rootNamespace": "AzureLight.Presentation",
-  "references": ["AzureLight.Core", "AzureLight.Content"],
+  "references": ["AzureLight.Core", "AzureLight.Content", "UnityEngine.UI", "Unity.TextMeshPro"],
   "autoReferenced": false
 }
