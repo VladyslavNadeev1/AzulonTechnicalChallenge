@@ -1,0 +1,6 @@
+{
+  "name": "AzureLight.Presentation",
+  "rootNamespace": "AzureLight.Presentation",
+  "references": ["AzureLight.Core", "AzureLight.Content"],
+  "autoReferenced": false
+}

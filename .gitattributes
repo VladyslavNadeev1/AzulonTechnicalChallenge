@@ -1,0 +1,17 @@
+* text=auto
+
+*.cs       text diff=csharp
+*.uxml     text
+*.uss      text diff=css
+*.tss      text diff=css
+
+*.asmdef   text eol=lf
+*.json     text eol=lf
+*.asset    text eol=lf merge=unityyamlmerge
+*.meta     text eol=lf merge=unityyamlmerge
+*.prefab   text eol=lf merge=unityyamlmerge
+*.unity    text eol=lf merge=unityyamlmerge
+
+*.png      binary
+*.wav      binary
+*.ttf      binary
