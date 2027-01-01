@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6eddedf5ec811024d90531fbd325bcb4, type: 3}
+  m_Name: LastAlbatross
+  m_EditorClassIdentifier: AzureLight.Content::AzureLight.Content.ShipDefinition
+  _wantedAffinity: {fileID: 11400000, guid: 23bbbfe169537c24cab117e3d026bdb4, type: 2}
+  _homeWater: {fileID: 11400000, guid: 51ddb9c137a12e147b5e54f3d875bf12, type: 2}
+  <DisplayName>k__BackingField: Last Albatross
+  <Message>k__BackingField: We have been lost since the Long Night. Burn bright for
+    us.
+  <WantedCount>k__BackingField: 3
+  <Reward>k__BackingField: 40

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b174ba70235cbc7449bb49aed8451fa0, type: 3}
+  m_Name: GameBalance
+  m_EditorClassIdentifier: AzureLight.Content::AzureLight.Content.GameBalance
+  _ranksFromBest:
+  - <Title>k__BackingField: Legend of the Azure Coast
+    <MaxNights>k__BackingField: 8
+  - <Title>k__BackingField: Master Keeper
+    <MaxNights>k__BackingField: 12
+  <DefaultRankTitle>k__BackingField: Faithful Keeper
+  <SocketCount>k__BackingField: 5
+  <StartingEmbers>k__BackingField: 10
+  <DawnRadiance>k__BackingField: 100
