@@ -44,4 +44,39 @@ namespace AzureLight.Tests
 
         public void Apply(BeamContext context) => _apply(context);
     }
+
+    internal sealed class FakeShip : IShip
+    {
+        public string DisplayName { get; set; } = "Ship";
+
+        public string Message { get; set; } = "Message";
+
+        public IAffinity WantedAffinity { get; set; } = new FakeAffinity();
+
+        public int WantedCount { get; set; } = 1;
+
+        public int Reward { get; set; } = 5;
+
+        public IWater HomeWater { get; set; } = new FakeWater();
+    }
+
+    internal sealed class FirstChoice : IRandomSource
+    {
+        public int Next(int exclusiveMax) => 0;
+    }
+
+    internal sealed class FakeRules : IGameRules
+    {
+        public IReadOnlyList<IRelic> Relics { get; set; } = Array.Empty<IRelic>();
+
+        public IReadOnlyList<IWater> Waters { get; set; } = Array.Empty<IWater>();
+
+        public IReadOnlyList<IShip> Ships { get; set; } = Array.Empty<IShip>();
+
+        public int SocketCount { get; set; } = 5;
+
+        public int StartingEmbers { get; set; } = 10;
+
+        public int DawnRadiance { get; set; } = 100;
+    }
 }
