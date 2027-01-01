@@ -5,7 +5,7 @@ using UnityEngine;
 namespace AzureLight.Content
 {
     [CreateAssetMenu(menuName = "Azure Light/Relic", fileName = "Relic")]
-    public sealed class RelicDefinition : ScriptableObject, IRelic
+    public sealed class RelicDefinition : ScriptableObject, IRelic, ICatalogEntry
     {
         [SerializeField] private AffinityDefinition _affinity;
         [SerializeField] private WaterDefinition _water;
@@ -27,31 +27,48 @@ namespace AzureLight.Content
 
         public IReadOnlyList<IRelicEffect> Effects => _effects;
 
-        public bool IsComplete =>
-            _affinity != null
-            && _water != null
-            && Icon != null
-            && !string.IsNullOrEmpty(DisplayName)
-            && AreEffectsConfigured;
-
-        private bool AreEffectsConfigured
-        {
-            get
-            {
-                for (var i = 0; i < _effects.Count; i++)
-                {
-                    if (_effects[i] is null or IConfigurableEffect { IsConfigured: false })
-                    {
-                        return false;
-                    }
-                }
-
-                return true;
-            }
-        }
+        public bool IsComplete => FindMissingFields().Count == 0;
 
         IAffinity IRelic.Affinity => _affinity;
 
         IWater IRelic.Water => _water;
+
+        public IReadOnlyList<string> FindMissingFields()
+        {
+            var missing = new List<string>();
+            if (string.IsNullOrEmpty(DisplayName))
+            {
+                missing.Add("name");
+            }
+
+            if (Icon == null)
+            {
+                missing.Add("icon");
+            }
+
+            if (_affinity == null)
+            {
+                missing.Add("affinity");
+            }
+
+            if (_water == null)
+            {
+                missing.Add("water");
+            }
+
+            for (var i = 0; i < _effects.Count; i++)
+            {
+                if (_effects[i] == null)
+                {
+                    missing.Add($"script of effect {i + 1}");
+                }
+                else if (_effects[i] is IConfigurableEffect { IsConfigured: false })
+                {
+                    missing.Add($"settings of {_effects[i].GetType().Name}");
+                }
+            }
+
+            return missing;
+        }
     }
 }

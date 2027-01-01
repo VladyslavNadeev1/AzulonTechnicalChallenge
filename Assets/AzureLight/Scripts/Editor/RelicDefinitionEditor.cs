@@ -22,9 +22,7 @@ namespace AzureLight.Editor
         public override VisualElement CreateInspectorGUI()
         {
             var root = new VisualElement();
-            _incompleteNotice = new HelpBox(
-                "Fill in the name, icon, affinity, water and every field of the effects. Until then the relic stays out of the game catalog.",
-                HelpBoxMessageType.Warning);
+            _incompleteNotice = new HelpBox(string.Empty, HelpBoxMessageType.Warning);
             root.Add(_incompleteNotice);
 
             InspectorElement.FillDefaultInspector(root, serializedObject, this);
@@ -48,8 +46,9 @@ namespace AzureLight.Editor
 
         private void RefreshNotice()
         {
-            var isComplete = ((RelicDefinition)target).IsComplete;
-            _incompleteNotice.style.display = isComplete ? DisplayStyle.None : DisplayStyle.Flex;
+            var relic = (RelicDefinition)target;
+            _incompleteNotice.style.display = relic.IsComplete ? DisplayStyle.None : DisplayStyle.Flex;
+            _incompleteNotice.text = $"This relic stays out of the game. Missing: {string.Join(", ", relic.FindMissingFields())}.";
         }
 
         private void RebuildEffects()
