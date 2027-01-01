@@ -20,6 +20,7 @@ The project uses packages from Unity only: uGUI, TextMesh Pro, Input System and 
 - **Keep.** Salvaged relics go to your Satchel. Point at a relic to inspect it.
 - **Arrange.** Click a relic to place it in the lantern, or drag it to a socket of your choice. Click it again or drag it out to remove it.
 - **Light the beam.** This ends the night. You earn embers equal to the radiance of the beam.
+- **Start over.** The round arrow in the top right corner begins a new run at once. The button next to it mutes the sound.
 
 Reach 100 radiance to bring back the dawn. A full run takes around ten nights.
 
@@ -56,7 +57,7 @@ Presentation ──> Content ──> Core
 - **Core** holds the state and every rule. `GameSession` owns the purse, the satchel, the shore, the lantern, the beam and the horizon. It raises `Changed` when something moves. It does not know that Unity exists.
 - **Content** describes the game. Definitions implement Core interfaces such as `IRelic`, so the rules never depend on ScriptableObjects.
 - **Presentation** shows the state and passes input on. `GamePresenter` listens to the session and refreshes the views. Views are prefabs with serialized references and hold no rules.
-- `GameBootstrap` is the only entry point. It creates the session, the screen and the presenter. There are no singletons and no static state.
+- `GameBootstrap` is the only entry point. It creates the session, the screen and the presenter. A restart releases all three and creates them again, so nothing leaks from one run into the next. There are no singletons and no static state.
 
 The interface redraws on events. No script has an `Update` method.
 
