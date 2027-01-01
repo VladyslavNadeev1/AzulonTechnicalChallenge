@@ -1,13 +1,17 @@
+using System;
 using System.Collections.Generic;
 using AzureLight.Content;
 using AzureLight.Core;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 namespace AzureLight.Presentation
 {
     public sealed class StatusBarView : MonoBehaviour
     {
+        public event Action RestartRequested;
+
         private readonly List<ReachMarkerView> _markers = new();
 
         [SerializeField] private TMP_Text _night;
@@ -17,6 +21,7 @@ namespace AzureLight.Presentation
         [SerializeField] private FillBar _beamPreviewBar;
         [SerializeField] private Transform _markerRoot;
         [SerializeField] private ReachMarkerView _markerPrefab;
+        [SerializeField] private Button _restartButton;
 
         private GameCatalog _catalog;
 
@@ -24,6 +29,7 @@ namespace AzureLight.Presentation
         {
             _catalog = catalog;
             _embers.Show(catalog.StartingEmbers);
+            _restartButton.onClick.AddListener(OnRestartClicked);
             for (var i = 0; i < catalog.Waters.Count; i++)
             {
                 var marker = Instantiate(_markerPrefab, _markerRoot);
@@ -60,6 +66,8 @@ namespace AzureLight.Presentation
                 ? $"Best beam {horizon.Reach}. Shine {_catalog.DawnRadiance} to bring back the dawn"
                 : $"Best beam {horizon.Reach}. The dawn has returned";
         }
+
+        private void OnRestartClicked() => RestartRequested?.Invoke();
 
         private float PortionOfDawn(int radiance) => Mathf.Clamp01((float)radiance / _catalog.DawnRadiance);
     }
