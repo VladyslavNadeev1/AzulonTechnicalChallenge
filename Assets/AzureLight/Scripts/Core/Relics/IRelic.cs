@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+
 namespace AzureLight.Core
 {
     public interface IRelic
@@ -11,5 +13,7 @@ namespace AzureLight.Core
         int Glow { get; }
 
         int Price { get; }
+
+        IReadOnlyList<IRelicEffect> Effects { get; }
     }
 }
