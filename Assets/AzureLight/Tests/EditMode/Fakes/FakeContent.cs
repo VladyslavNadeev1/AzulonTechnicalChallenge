@@ -1,3 +1,5 @@
+using System;
+using System.Collections.Generic;
 using AzureLight.Core;
 
 namespace AzureLight.Tests
@@ -25,5 +27,21 @@ namespace AzureLight.Tests
         public int Glow { get; set; } = 1;
 
         public int Price { get; set; } = 1;
+
+        public IReadOnlyList<IRelicEffect> Effects { get; set; } = Array.Empty<IRelicEffect>();
+    }
+
+    internal sealed class FakeEffect : IRelicEffect
+    {
+        private readonly Action<BeamContext> _apply;
+
+        public string Description => "Effect";
+
+        public FakeEffect(Action<BeamContext> apply)
+        {
+            _apply = apply;
+        }
+
+        public void Apply(BeamContext context) => _apply(context);
     }
 }
