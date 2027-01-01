@@ -225,7 +225,7 @@ GameObject:
   - component: {fileID: 555099084}
   - component: {fileID: 555099083}
   m_Layer: 0
-  m_Name: Sound
+  m_Name: SoundSource
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -466,7 +466,7 @@ GameObject:
   - component: {fileID: 559582244}
   - component: {fileID: 559582243}
   m_Layer: 0
-  m_Name: Game
+  m_Name: GameBootstrap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
