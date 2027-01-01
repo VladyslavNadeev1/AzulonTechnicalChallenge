@@ -1,0 +1,6 @@
+{
+  "name": "AzureLight.Content",
+  "rootNamespace": "AzureLight.Content",
+  "references": ["AzureLight.Core"],
+  "autoReferenced": false
+}

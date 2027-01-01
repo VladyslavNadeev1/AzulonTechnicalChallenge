@@ -1,0 +1,7 @@
+{
+  "name": "AzureLight.Editor",
+  "rootNamespace": "AzureLight.Editor",
+  "references": ["AzureLight.Core", "AzureLight.Content"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}
