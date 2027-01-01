@@ -1,9 +1,6 @@
 * text=auto
 
 *.cs       text diff=csharp
-*.uxml     text
-*.uss      text diff=css
-*.tss      text diff=css
 
 *.asmdef   text eol=lf
 *.json     text eol=lf
