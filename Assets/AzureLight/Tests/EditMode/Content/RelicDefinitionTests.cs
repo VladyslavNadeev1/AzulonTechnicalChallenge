@@ -4,6 +4,7 @@ using AzureLight.Content;
 using AzureLight.Core;
 using NUnit.Framework;
 using UnityEditor;
+using UnityEngine;
 using Object = UnityEngine.Object;
 
 namespace AzureLight.Tests
@@ -30,6 +31,7 @@ namespace AzureLight.Tests
 
             SetOnlyEffect(new AffinityBeamBoost());
             Assert.That(_relic.IsComplete, Is.False);
+            Assert.That(_relic.FindMissingFields(), Is.EqualTo(new[] { $"settings of {nameof(AffinityBeamBoost)}" }));
 
             FillEffectAffinity();
             Assert.That(_relic.IsComplete, Is.True);
@@ -41,6 +43,19 @@ namespace AzureLight.Tests
             SetOnlyEffect(null);
 
             Assert.That(_relic.IsComplete, Is.False);
+        }
+
+        [Test]
+        public void EmptyAssetsNameEveryMissingField()
+        {
+            var relic = ScriptableObject.CreateInstance<RelicDefinition>();
+            var ship = ScriptableObject.CreateInstance<ShipDefinition>();
+
+            Assert.That(relic.FindMissingFields(), Is.EqualTo(new[] { "name", "icon", "affinity", "water" }));
+            Assert.That(ship.FindMissingFields(), Is.EqualTo(new[] { "name", "wanted affinity", "home water" }));
+
+            Object.DestroyImmediate(relic);
+            Object.DestroyImmediate(ship);
         }
 
         [Test]
