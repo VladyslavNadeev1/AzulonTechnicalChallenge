@@ -68,7 +68,7 @@ The interface redraws on events. No script has an `Update` method.
 3. Press **Add effect** and choose a behaviour.
 4. Press Play. The catalog collects relics on its own.
 
-An incomplete relic stays out of the game, and its inspector says so. Affinities, waters and ships work the same way: create an asset and it is in the game.
+An incomplete relic stays out of the game. Its inspector says what is missing, and so does an error in the Console when you press Play. Affinities, waters and ships work the same way: create an asset and it is in the game.
 
 ## Add a behaviour with one class
 

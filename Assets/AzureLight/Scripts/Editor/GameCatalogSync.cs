@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using AzureLight.Content;
 using UnityEditor;
+using UnityEngine;
 using Object = UnityEngine.Object;
 
 namespace AzureLight.Editor
@@ -22,6 +23,11 @@ namespace AzureLight.Editor
             if (change == PlayModeStateChange.ExitingEditMode)
             {
                 SyncAll();
+            }
+            else if (change == PlayModeStateChange.EnteredPlayMode)
+            {
+                ReportIncomplete<RelicDefinition>();
+                ReportIncomplete<ShipDefinition>();
             }
         }
 
@@ -62,6 +68,18 @@ namespace AzureLight.Editor
                 if (serializedCatalog.ApplyModifiedPropertiesWithoutUndo())
                 {
                     AssetDatabase.SaveAssetIfDirty(catalog);
+                }
+            }
+        }
+
+        private static void ReportIncomplete<T>() where T : Object, ICatalogEntry
+        {
+            foreach (var entry in LoadAll<T>())
+            {
+                if (!entry.IsComplete)
+                {
+                    var missing = string.Join(", ", entry.FindMissingFields());
+                    Debug.LogError($"{entry.name} stays out of the game. Missing: {missing}.", entry);
                 }
             }
         }
