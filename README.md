@@ -73,24 +73,31 @@ An incomplete relic stays out of the game, and its inspector says so. Affinities
 ## Add a behaviour with one class
 
 ```csharp
-[Serializable]
-public sealed class FullLanternBeamBoost : IRelicEffect
+using System;
+using AzureLight.Core;
+using UnityEngine;
+
+namespace AzureLight.Content
 {
-    [SerializeField, Min(1)] private int _percent = 20;
-
-    public string Description => $"+{_percent}% beam when every socket is filled";
-
-    public void Apply(BeamContext context)
+    [Serializable]
+    public sealed class FullLanternBeamBoost : IRelicEffect
     {
-        if (context.CountEmptySockets() == 0)
+        [SerializeField, Min(1)] private int _percent = 20;
+
+        public string Description => $"+{_percent}% beam when every socket is filled";
+
+        public void Apply(BeamContext context)
         {
-            context.AddBoost(_percent);
+            if (context.CountEmptySockets() == 0)
+            {
+                context.AddBoost(_percent);
+            }
         }
     }
 }
 ```
 
-Save it in `Scripts/Content/Effects`. It appears in the **Add effect** menu, and the interface shows its description. No other file changes.
+Save it as `FullLanternBeamBoost.cs` in `Scripts/Content/Effects`. It appears in the **Add effect** menu, and the interface shows its description. No other file changes.
 
 Effects only add glow, boost or embers, so their order never changes the result.
 
