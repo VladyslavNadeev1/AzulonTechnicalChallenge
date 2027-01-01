@@ -5,10 +5,12 @@ using UnityEngine;
 namespace AzureLight.Content
 {
     [Serializable]
-    public sealed class NeighbourAffinityGlow : IRelicEffect
+    public sealed class NeighbourAffinityGlow : IConfigurableEffect
     {
         [SerializeField] private AffinityDefinition _affinity;
         [SerializeField, Min(1)] private int _glow = 2;
+
+        public bool IsConfigured => _affinity != null;
 
         public string Description => $"+{_glow} glow for each {_affinity.DisplayName} neighbour";
 
