@@ -99,6 +99,8 @@ namespace AzureLight.Content
 
 Save it as `FullLanternBeamBoost.cs` in `Scripts/Content/Effects`. It appears in the **Add effect** menu, and the interface shows its description. No other file changes.
 
+If an effect needs a reference, such as an affinity, implement `IConfigurableEffect` instead. A relic with an effect that is not configured counts as incomplete and stays out of the game.
+
 Effects only add glow, boost or embers, so their order never changes the result.
 
 ## Tests
