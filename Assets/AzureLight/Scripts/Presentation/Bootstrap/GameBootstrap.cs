@@ -24,6 +24,7 @@ namespace AzureLight.Presentation
             _session = new GameSession(_catalog, new SeededRandomSource(Environment.TickCount));
             _screen = Instantiate(_screenPrefab);
             _screen.Initialize(_catalog, _sound);
+            _screen.StatusBar.RestartRequested += RestartGame;
             _screen.Dawn.RestartRequested += RestartGame;
             _presenter = new GamePresenter(_catalog, _session, _screen, _sound);
             _screen.Intro.Show();
@@ -43,6 +44,7 @@ namespace AzureLight.Presentation
                 return;
             }
 
+            _screen.StatusBar.RestartRequested -= RestartGame;
             _screen.Dawn.RestartRequested -= RestartGame;
             _presenter.Dispose();
             _session.Dispose();
