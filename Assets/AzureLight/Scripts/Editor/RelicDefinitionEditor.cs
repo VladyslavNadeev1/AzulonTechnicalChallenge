@@ -23,7 +23,7 @@ namespace AzureLight.Editor
         {
             var root = new VisualElement();
             _incompleteNotice = new HelpBox(
-                "Fill in the name, icon, affinity and water. Until then the relic stays out of the game catalog.",
+                "Fill in the name, icon, affinity, water and every field of the effects. Until then the relic stays out of the game catalog.",
                 HelpBoxMessageType.Warning);
             root.Add(_incompleteNotice);
 
