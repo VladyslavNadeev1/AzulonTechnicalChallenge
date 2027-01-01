@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f7b06c0d351b774a9a627492b4decc0, type: 3}
+  m_Name: GameCatalog
+  m_EditorClassIdentifier: AzureLight.Content::AzureLight.Content.GameCatalog
+  _relics:
+  - {fileID: 11400000, guid: 68390f2507d5ade4185c4748d60435e7, type: 2}
+  - {fileID: 11400000, guid: 4c431e2fe46c7eb4d9a4a0a36ae34a66, type: 2}
+  - {fileID: 11400000, guid: 0cfc51d97cf5a6d438f86c4f14f505de, type: 2}
+  - {fileID: 11400000, guid: 08bfdb15ef9edee47998cf8ec4e5e124, type: 2}
+  - {fileID: 11400000, guid: 3dff83e0f5415884489a1cfb418da41c, type: 2}
+  - {fileID: 11400000, guid: b636374e75b51704882270ac8aafd12a, type: 2}
+  - {fileID: 11400000, guid: fa08fc7fddb776b4cac5c306a2fa1c9d, type: 2}
+  - {fileID: 11400000, guid: 7c2468f1a9ae1414f86e5aa6cb1f72aa, type: 2}
+  - {fileID: 11400000, guid: 750c1b1fa5ab31d4aa6f6446c71d884b, type: 2}
+  - {fileID: 11400000, guid: 899e6c00d087cca4ebbca7521c6ec9aa, type: 2}
+  - {fileID: 11400000, guid: 53616e79f41b7914ca2989247998ae6a, type: 2}
+  - {fileID: 11400000, guid: e4511b247ee2f1643a4ac77c702c81ba, type: 2}
+  - {fileID: 11400000, guid: c3b2399fd74488241aee84d86e6c8bbe, type: 2}
+  - {fileID: 11400000, guid: 1f94965f5272f0a4891395d10b96399b, type: 2}
+  - {fileID: 11400000, guid: 61663a861fc034746a823f96e0e3a4d2, type: 2}
+  - {fileID: 11400000, guid: b8e087d43b763bc43b8867989e54c8ab, type: 2}
+  _waters:
+  - {fileID: 11400000, guid: 55f194a816f59e340a73ec23e2d661a7, type: 2}
+  - {fileID: 11400000, guid: f033a7dc4e348114fa90a47929f340a0, type: 2}
+  - {fileID: 11400000, guid: 51ddb9c137a12e147b5e54f3d875bf12, type: 2}
+  - {fileID: 11400000, guid: 1eca262960f2fc0458244a7067d75c03, type: 2}
+  _ships:
+  - {fileID: 11400000, guid: 4531b2a764638a14bae182143c4f9fa5, type: 2}
+  - {fileID: 11400000, guid: 81b5e77e7edae3d4da1d0907340051b7, type: 2}
+  - {fileID: 11400000, guid: a18658ec02db29d4aa8973de165b4961, type: 2}
+  - {fileID: 11400000, guid: 807bbee9566dd4340b71028c047c733c, type: 2}
+  - {fileID: 11400000, guid: 603e417fb653cf94c8a80131cfafccbc, type: 2}
+  - {fileID: 11400000, guid: 216831649bb386a46afec152c4e995cb, type: 2}
+  - {fileID: 11400000, guid: 2be497cb62fa8ae458c4623796ce3512, type: 2}
+  - {fileID: 11400000, guid: 487dc526063fa1f40a5ce03772205bc9, type: 2}
+  - {fileID: 11400000, guid: 6ea4f8af47b96f24983c7dc839660ee8, type: 2}
+  <Balance>k__BackingField: {fileID: 11400000, guid: 7a4a003c6b3bc4941af4f7f39da3f3c2, type: 2}

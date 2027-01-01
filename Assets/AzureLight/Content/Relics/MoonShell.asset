@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 644c76a842e453043b5e9335b0d675b4, type: 3}
+  m_Name: MoonShell
+  m_EditorClassIdentifier: AzureLight.Content::AzureLight.Content.RelicDefinition
+  _affinity: {fileID: 11400000, guid: 1eb622bdc4f48494b968096a0b6fbb66, type: 2}
+  _water: {fileID: 11400000, guid: 55f194a816f59e340a73ec23e2d661a7, type: 2}
+  _effects:
+  - rid: 4003360353988116691
+  <DisplayName>k__BackingField: Moon Shell
+  <Description>k__BackingField: Hold it to your ear and you can hear the quiet.
+  <Icon>k__BackingField: {fileID: 21300000, guid: 02a21eab88b453f4bbca5d40ba0a12ee, type: 3}
+  <Glow>k__BackingField: 2
+  <Price>k__BackingField: 6
+  references:
+    version: 2
+    RefIds:
+    - rid: 4003360353988116691
+      type: {class: EmptySocketGlow, ns: AzureLight.Content, asm: AzureLight.Content}
+      data:
+        _glow: 1

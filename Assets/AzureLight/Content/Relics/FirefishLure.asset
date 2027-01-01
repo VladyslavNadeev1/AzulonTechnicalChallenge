@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 644c76a842e453043b5e9335b0d675b4, type: 3}
+  m_Name: FirefishLure
+  m_EditorClassIdentifier: AzureLight.Content::AzureLight.Content.RelicDefinition
+  _affinity: {fileID: 11400000, guid: 23bbbfe169537c24cab117e3d026bdb4, type: 2}
+  _water: {fileID: 11400000, guid: 51ddb9c137a12e147b5e54f3d875bf12, type: 2}
+  _effects:
+  - rid: 4003360353988116699
+  <DisplayName>k__BackingField: Firefish Lure
+  <Description>k__BackingField: The fish are gone. The fire stayed on the hook.
+  <Icon>k__BackingField: {fileID: 21300000, guid: 4c0b24e0f9629f0429a224afacd47b53, type: 3}
+  <Glow>k__BackingField: 9
+  <Price>k__BackingField: 35
+  references:
+    version: 2
+    RefIds:
+    - rid: 4003360353988116699
+      type: {class: AffinityBeamBoost, ns: AzureLight.Content, asm: AzureLight.Content}
+      data:
+        _affinity: {fileID: 11400000, guid: 23bbbfe169537c24cab117e3d026bdb4, type: 2}
+        _percent: 6

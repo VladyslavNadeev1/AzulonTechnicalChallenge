@@ -15,7 +15,7 @@ namespace AzureLight.Content
 
         [field: SerializeField, TextArea] public string Description { get; private set; }
 
-        [field: SerializeField] public Texture2D Icon { get; private set; }
+        [field: SerializeField] public Sprite Icon { get; private set; }
 
         [field: SerializeField, Min(0)] public int Glow { get; private set; } = 3;
 
