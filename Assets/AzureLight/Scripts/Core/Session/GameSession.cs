@@ -6,8 +6,6 @@ namespace AzureLight.Core
     {
         public event Action Changed;
 
-        public event Action<NightReport> NightEnded;
-
         private const int FirstNight = 1;
 
         private readonly IGameRules _rules;
@@ -85,7 +83,6 @@ namespace AzureLight.Core
             Night++;
             ShipLane.CallNext();
             Purse.Earn(report.TotalEmbers);
-            NightEnded?.Invoke(report);
             return report;
         }
 
